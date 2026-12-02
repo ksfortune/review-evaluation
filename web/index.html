@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#f5f7f2">
+  <title>Тон отзыва</title>
+  <link rel="stylesheet" href="/style.css">
+  <script src="/ui.js" defer></script>
+</head>
+<body>
+  <main class="shell">
+    <header class="intro">
+      <h1>Тон отзыва</h1>
+    </header>
+
+    <form class="editor" action="/" method="post">
+      <div class="editor-heading">
+        <label for="review">Текст отзыва</label>
+        <span class="count" id="count">$count / $limit</span>
+      </div>
+      <textarea id="review" name="review" rows="5" maxlength="$limit" required aria-describedby="count" placeholder="Введите отзыв">$review</textarea>
+      $error
+      <div class="submit-row">
+        <div class="provider-settings">
+          <div class="provider-field">
+            <label for="provider">Языковая модель</label>
+            <select id="provider" name="provider" aria-describedby="provider-note">$provider_options</select>
+          </div>
+          <p class="provider" id="provider-note" aria-live="polite">$provider_note</p>
+        </div>
+        <button class="submit" type="submit"><span class="submit-label">Проверить тональность</span><span class="submit-icon" aria-hidden="true">→</span></button>
+      </div>
+    </form>
+
+    <section class="results" aria-labelledby="results-title">
+      <div class="section-head">
+        <h2 id="results-title">Результаты анализа</h2>
+        $comparison
+      </div>
+      <div class="cards">
+        $local_card
+        $llm_card
+      </div>
+    </section>
+  </main>
+</body>
+</html>
