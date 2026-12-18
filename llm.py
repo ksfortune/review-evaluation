@@ -1,4 +1,3 @@
-"""Adapters for Ollama, Gemini and OpenAI."""
 import json
 import os
 from urllib.error import HTTPError, URLError
