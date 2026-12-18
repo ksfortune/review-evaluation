@@ -1,4 +1,3 @@
-"""Local Python web application with server-rendered HTML."""
 import argparse
 from functools import partial
 from html import escape
