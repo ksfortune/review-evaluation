@@ -1,4 +1,3 @@
-"""Binary sentiment classifier trained on word and character TF-IDF features."""
 from collections import Counter
 from math import exp, log, sqrt
 from pathlib import Path
