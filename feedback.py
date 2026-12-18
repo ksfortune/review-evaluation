@@ -1,4 +1,3 @@
-"""Persist corrections and retrain the local classifier without blocking requests."""
 import base64
 import hmac
 import json
