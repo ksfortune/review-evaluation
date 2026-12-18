@@ -1,4 +1,3 @@
-"""Train and evaluate a binary sentiment model on the WB Review Dataset CSV."""
 import argparse
 from collections import Counter
 import csv
